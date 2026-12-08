@@ -1,0 +1,6 @@
+Options -Indexes
+DirectoryIndex index.php
+RedirectMatch 404 "(?i)(^|/)\.git(/|$)"
+<FilesMatch "(?i)^(database\.sql|app\.php|accounts\.php|meals\.php|journal\.php|photo\.php)$">
+    Require all denied
+</FilesMatch>
